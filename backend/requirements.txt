@@ -1,0 +1,8 @@
+Flask>=3.0,<4
+Flask-SQLAlchemy>=3.1,<4
+Flask-Migrate>=4.0,<5
+SQLAlchemy>=2.0,<3
+python-dotenv>=1.0
+Pillow>=10.0
+# Optionnel : PostgreSQL/PostGIS (voir docs/postgis.md)
+# psycopg2-binary>=2.9

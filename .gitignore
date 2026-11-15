@@ -1,0 +1,41 @@
+# Secrets
+.env
+*.keystore
+key.properties
+mobile/android/app/src/main/AndroidManifest.xml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Backend
+backend/*.db
+backend/instance/
+backend/uploads/
+
+# IA : poids, runs, donnees volumineuses
+*.pt
+*.onnx
+runs/
+ai/weights/*
+!ai/weights/.gitkeep
+data/raw/*
+data/processed/*
+data/annotations/*
+!data/*/.gitkeep
+*.osm.pbf
+
+# Flutter / Android (regeneres par install.bat)
+mobile/android/
+mobile/ios/
+mobile/.dart_tool/
+mobile/build/
+mobile/.metadata
+mobile/pubspec.lock
+mobile/.flutter-plugins*
+mobile/*.iml
+.idea/
+.vscode/
