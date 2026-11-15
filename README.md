@@ -1,4 +1,4 @@
-<img width="615" height="409" alt="image" src="https://github.com/user-attachments/assets/3f95e6a4-634b-42bd-9929-8f46e9043ba1" />
+<img width=100% height="409" alt="image" src="https://github.com/user-attachments/assets/3f95e6a4-634b-42bd-9929-8f46e9043ba1" />
 
 
 # SmoothRoad Oriental
