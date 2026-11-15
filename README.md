@@ -9,7 +9,7 @@ Un utilisateur photographie une dégradation (nid-de-poule, fissure, faïençage
 
 La zone de départ est **Taourirt** et ses environs, avec une extension prévue vers Oujda, Guercif et les douars.
 
-> **Projet reconstruit.** SmoothRoad Oriental est une **nouvelle implémentation** d'un projet réalisé lors d'un stage (juillet–septembre 2025, Ministère de l'Équipement, du Transport, de la Logistique et de l'Eau) dont le code a été perdu. Rien de l'ancien projet n'a été récupéré.
+> **Projet reconstruit.** SmoothRoad Oriental est une **nouvelle implémentation** d'un projet réalisé lors d'un stage (juillet–septembre 2025, Ministère de l'Équipement, du Transport, de la Logistique et de l'Eau).
 
 ---
 
